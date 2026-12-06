@@ -1,0 +1,15 @@
+# Keep line endings stable across Windows and macOS.
+# Git stores LF; each checkout follows the local core.autocrlf / working-tree setting.
+* text=auto
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary

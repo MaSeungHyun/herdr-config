@@ -1,0 +1,251 @@
+{
+  "theme": {
+    "light": "herdr-glass",
+    "dark": "graphite"
+  },
+  "file": {
+    "id": "root",
+    "cloned_from": {
+      "name": "main",
+      "version": "0.1.18"
+    },
+    "type": "row",
+    "children": [
+      {
+        "id": "sidebar",
+        "type": "column",
+        "children": [
+          {
+            "id": "brand",
+            "type": "block",
+            "content": {
+              "mod": "herdr-glass-chrome"
+            },
+            "size": {
+              "px": 46.0
+            },
+            "window_drag": true
+          },
+          {
+            "id": "sidebar-lists",
+            "type": "column",
+            "children": [
+              {
+                "id": "spaces",
+                "type": "block",
+                "content": {
+                  "mod": "herdr-glass-spaces"
+                },
+                "size": {
+                  "weight": 1.0
+                },
+                "min": 90.0
+              },
+              {
+                "id": "agents",
+                "type": "block",
+                "content": {
+                  "mod": "herdr-glass-agents"
+                },
+                "size": {
+                  "weight": 1.0
+                },
+                "min": 90.0
+              }
+            ]
+          },
+          {
+            "id": "sidebar-footer",
+            "type": "block",
+            "content": {
+              "mod": "herdr-glass-chrome",
+              "props": {
+                "footer": true
+              }
+            },
+            "size": {
+              "px": 97.0
+            }
+          }
+        ],
+        "size": {
+          "px": 250.0
+        },
+        "min": 44.0,
+        "max": 480.0,
+        "background": "#15171d66",
+        "border": {
+          "width": 1.0,
+          "color": "#ffffff1f"
+        },
+        "radius": 16.0,
+        "shadow": "lg",
+        "resizable": false
+      },
+      {
+        "id": "work",
+        "type": "column",
+        "children": [
+          {
+            "id": "tabs",
+            "type": "row",
+            "children": [
+              {
+                "id": "tab-strip",
+                "type": "block",
+                "content": {
+                  "mod": "herdr-glass-tabs"
+                },
+                "window_drag": true
+              }
+            ],
+            "size": {
+              "px": 42.0
+            },
+            "background": "#15171d66",
+            "border": {
+              "width": 1.0,
+              "color": "#ffffff1f"
+            },
+            "radius": 16.0,
+            "shadow": "md",
+            "resizable": false
+          },
+          {
+            "id": "work-body",
+            "type": "row",
+            "children": [
+              {
+                "id": "main",
+                "type": "block",
+                "content": {
+                  "tab": "active",
+                  "pane": {
+                    "header": {
+                      "content": {
+                        "mod": "herdr-glass-pane"
+                      },
+                      "reveal": "always",
+                      "height": 30.0,
+                      "position": "top"
+                    },
+                    "background": "#21252bd9",
+                    "border": {
+                      "width": 1.0,
+                      "color": "#ffffff14"
+                    },
+                    "focus": {
+                      "width": 1.0,
+                      "color": "#ffffff2e"
+                    },
+                    "radius": 16.0,
+                    "gap": 10.0,
+                    "lone": true
+                  }
+                }
+              },
+              {
+                "id": "panel",
+                "type": "column",
+                "children": [
+                  {
+                    "id": "panel-body",
+                    "type": "stack",
+                    "children": [
+                      {
+                        "id": "files",
+                        "type": "block",
+                        "content": {
+                          "mod": "files"
+                        }
+                      },
+                      {
+                        "id": "changes",
+                        "type": "block",
+                        "content": {
+                          "mod": "changes"
+                        }
+                      }
+                    ],
+                    "active": "files"
+                  }
+                ],
+                "size": {
+                  "px": 340.0
+                },
+                "min": 280.0,
+                "max": 900.0,
+                "hidden": true,
+                "background": "#15171d66",
+                "border": {
+                  "width": 1.0,
+                  "color": "#ffffff1f"
+                },
+                "radius": 16.0,
+                "shadow": "lg"
+              }
+            ],
+            "gap": 10.0
+          },
+          {
+            "id": "status",
+            "type": "block",
+            "content": {
+              "mod": "herdr-glass-status"
+            },
+            "size": {
+              "px": 30.0
+            },
+            "background": "#15171d66",
+            "border": {
+              "width": 1.0,
+              "color": "#ffffff1f"
+            },
+            "radius": 12.0
+          }
+        ],
+        "gap": 10.0,
+        "resizable": false
+      }
+    ],
+    "background": {
+      "image": "mods/herdr-glass-bg/presets/graphite.jpg",
+      "fit": "cover"
+    },
+    "padding": 10.0,
+    "theme": "herdr-glass",
+    "colors": {
+      "accent": "#81a2be",
+      "background": "#282c3400",
+      "border": "#ffffff26",
+      "canvas": "#00000000",
+      "chrome": "#00000000",
+      "dim": "#ffffff80",
+      "done": "#8cc27d",
+      "foreground": "#d2d4d8",
+      "hover": "#ffffff1a",
+      "muted": "#ffffffb3",
+      "popover": "#1a1c22eb",
+      "raised": "#ffffff1c",
+      "selected": "#ffffff24",
+      "surface": "#24272ef7"
+    },
+    "font": "MesloLGM Nerd Font Mono",
+    "font_size": 14.0,
+    "font_weight": 400,
+    "terminal_line_height": 1.1200000047683716,
+    "terminal_padding": [
+      14.0,
+      16.0
+    ],
+    "terminal_opacity": 0.0,
+    "gap": 10.0,
+    "titlebar": "none",
+    "traffic_lights": [
+      24.0,
+      26.0
+    ],
+    "preview": "layouts/herdr-glass.svg",
+    "toast": "herdr-glass-toast"
+  }
+}

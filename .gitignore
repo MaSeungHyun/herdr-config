@@ -1,0 +1,19 @@
+# Per-machine runtime and window state
+*.sock
+telemetry/
+window.json
+view.json
+update-notes.json
+update-notes-cache.md
+update-notes-media/
+*.bak-*
+*.log
+
+# Session / space state (agent idle flags, pane IDs)
+data/
+seen.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
